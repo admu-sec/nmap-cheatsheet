@@ -4,12 +4,12 @@ A collection of useful Nmap commands and techniques, organized by category.
 
 ## Categories
 
-- [Scan Types](scan-types.md)
-- [Host Discovery](discovery.md)
-- [Port Scanning](port-scanning.md)
-- [Service & OS Detection](service-detection.md)
-- [NSE Scripts](nse-scripts.md)
-- [Evasion & Timing](evasion.md)
+- [Scan Types](scan-types/)
+- [Host Discovery](discovery/)
+- [Port Scanning](port-scanning/)
+- [Service & OS Detection](service-detection/)
+- [NSE Scripts](nse-scripts/)
+- [Evasion & Timing](evasion/)
 
 ## Usage
 
